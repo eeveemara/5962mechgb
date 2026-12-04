@@ -1,0 +1,61 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: 5962 Mechanical Training
+  structure:
+    - type: section
+      key: section-3
+      title: Home
+      path: home
+      description: ""
+      icon: house
+      default: true
+      children:
+        - type: space
+          key: space-3
+          title: Home
+          path: documentation
+          default: true
+          content:
+            directory: ./home/documentation
+    - type: section
+      key: section-2
+      title: Robot Cart - Training
+      path: robot-cart
+      description: ""
+      icon: cart-flatbed-boxes
+      children:
+        - type: space
+          key: space-2
+          title: Robot Cart - Training
+          path: robot-cart-training
+          default: true
+          content:
+            directory: ./documentation
+    - type: section
+      key: section-1
+      title: Rack and Pinion Claw - Training
+      path: rack-and-pinion-claw
+      description: ""
+      icon: gears
+      children:
+        - type: space
+          key: space-1
+          title: Rack and Pinion Claw - Training
+          path: documentation
+          default: true
+          content:
+            directory: ./rack-and-pinion-claw/documentation
+    - type: section
+      key: section-4
+      title: H2C 3D Printing - Training
+      path: h2c-3d-printing-training
+      description: ""
+      icon: print
+      children:
+        - type: space
+          key: space-4
+          title: H2C 3D Printing - Training
+          path: documentation
+          default: true
+          content:
+            directory: ./h2c-3d-printing-training/documentation
